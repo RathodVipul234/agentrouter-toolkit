@@ -29,7 +29,7 @@ load_dotenv()
 AUTH_TOKEN = os.environ.get("AGENTROUTER_TOKEN")
 API_ROOT = os.environ.get("AGENTROUTER_BASE_URL", "https://agentrouter.org")
 
-DEFAULT_MODEL = "claude-opus-4-8"
+DEFAULT_MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-opus-4-8")
 DEFAULT_MAX_TOKENS = 4096
 REQUEST_TIMEOUT = 120
 

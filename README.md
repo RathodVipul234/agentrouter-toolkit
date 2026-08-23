@@ -40,6 +40,7 @@ Then set your token in `.env`:
 ```env
 AGENTROUTER_TOKEN=your_token_here
 AGENTROUTER_BASE_URL=https://agentrouter.org
+ANTHROPIC_MODEL=claude-opus-4-8
 ```
 
 ### 3. Run
